@@ -181,7 +181,6 @@ Held-out test set (n = 1,488), Random Forest on ECFP4 fingerprints.
 
 **ROC-AUC = 0.7666**
 
-<img width="1624" height="708" alt="fig2_classification_report" src="https://github.com/user-attachments/assets/465c10a4-c36e-4d8f-b05c-ddb2187e752c" />
 
 
 ### Confusion matrix
