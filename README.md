@@ -261,18 +261,6 @@ The published figure labels the top features **NR-AR-LBD, NR-Aromatase, NR-ER, N
 
 ---
 
-## Reproducibility Notes
-
-Items to confirm against the code before relying on the numbers in this README.
-
-1. **Dataset size.** The paper's text says the NR-AR subset has 1,488 compounds, but the classification report shows 1,488 compounds in the *test* set alone (1,426 + 62). With an 80/20 split the full dataset would be about 7,440 compounds. State the true size and the exact training / test counts.
-2. **Feature labels in the importance plot.** Fig. 5 is labelled with Tox21 assay names (for example NR-AR-LBD, NR-ER, SR-ARE), not ECFP bit indices. Confirm which columns were fed to the model. If the feature matrix includes other assay outcomes, the model uses information beyond molecular structure, and the importances cannot be read as toxicophores. To interpret fingerprint bits as substructures, map bit indices back to fragments (for example with RDKit's `bitInfo`) and report those.
-3. **Which procedures were applied.** The Methods describe stratified 5-fold cross-validation, hyperparameter search and class weights, but the reported results do not state their outcomes or the final hyperparameters. State whether they were used (the model section lists 100 estimators), and report the selected values.
-4. **Random seed.** The paper says seeding ensures reproducibility but does not give the seed. Record it.
-5. **Metrics to add.** PR-AUC, balanced accuracy, a majority-class baseline, and confidence intervals (for example by bootstrap) would strengthen the evaluation.
-
----
-
 **Data:** place the Tox21 NR-AR table (SMILES plus binary label) in `data/raw/`.
 
 **Run:**
