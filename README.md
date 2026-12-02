@@ -319,10 +319,7 @@ print(confusion_matrix(y_te, pred))
 
 ## Repository Structure
 
-> Suggested layout. Adjust to match your repository.
 
-```
-<repo-name>/
 ├── data/
 │   ├── raw/              # Tox21 NR-AR table (check the data terms before committing)
 │   └── processed/        # Sanitised molecules and ECFP4 feature matrix
