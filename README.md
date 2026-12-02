@@ -392,7 +392,7 @@ Research and Doctoral College, University of Greater Manchester, Bolton, United 
 |---|---|
 | Daniel Ndifreke Samuel | [0009-0001-2271-6590](https://orcid.org/0009-0001-2271-6590) |
 | John Olalere Ogunlola | [0009-0001-1546-1526](https://orcid.org/0009-0001-1546-1526) |
-| Celestine Iwendi | [ORCID to confirm] |
+| Celestine Iwendi | (0000-0003-4350-3911) |
 | Adedeji Edward Adesola | [0009-0001-8666-8292](https://orcid.org/0009-0001-8666-8292) |
 | Afeez Oluwaseun Akande | [0009-0004-7412-4222](https://orcid.org/0009-0004-7412-4222) |
 | Blessing Alice Alao-Olatunji | [0009-0005-5665-8164](https://orcid.org/0009-0005-5665-8164) |
